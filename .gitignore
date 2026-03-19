@@ -2,3 +2,6 @@ node_modules/
 logs/*.log
 data/*.json
 .env
+chrome/
+*.swp
+.DS_Store
